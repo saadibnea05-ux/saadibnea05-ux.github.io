@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saad Ibnea — student, technology enthusiast and aspiring web developer. Explore my skills, projects and creative work.">
+  <meta name="theme-color" content="#101027">
+  <title>Saad Ibnea | Student & Technology Enthusiast</title>
+  <meta name="author" content="Saad Ibnea">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="Saad Ibnea, portfolio, student, technology enthusiast, aspiring web developer">
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saad Ibnea | Student &amp; Technology Enthusiast">
+  <meta property="og:description" content="Official portfolio of Saad Ibnea — student, technology enthusiast, and aspiring web developer. Explore skills, projects, and academic work.">
+  <meta property="og:image" content="saad-ibnea-photo.jpg">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Saad Ibnea | Student &amp; Technology Enthusiast">
+  <meta name="twitter:description" content="Official portfolio of Saad Ibnea — student, technology enthusiast, and aspiring web developer.">
+  <meta name="twitter:image" content="saad-ibnea-photo.jpg">
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saad Ibnea",
+    "alternateName": "Saad ibnea",
+    "description": "Student, technology enthusiast, and aspiring web developer.",
+    "image": "saad-ibnea-photo.jpg"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b0b1b;
+      --panel: rgba(255,255,255,.065);
+      --text: #f6f4ff;
+      --muted: #b9b6d1;
+      --line: rgba(255,255,255,.13);
+      --a: #8b5cf6;
+      --b: #22d3ee;
+      --c: #ec4899;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(139,92,246,.23), transparent 34rem),
+        radial-gradient(ellipse at 90% 28%, rgba(34,211,238,.13), transparent 30rem),
+        radial-gradient(ellipse at 55% 90%, rgba(236,72,153,.10), transparent 35rem),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,11,27,.76); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 850; letter-spacing: -.04em; font-size: 1.2rem; }
+    .brand span { background: linear-gradient(90deg,var(--b),var(--a),var(--c)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .navlinks { display:flex; gap:24px; color:var(--muted); font-size:.92rem; }
+    .navlinks a:hover, .dropdown-toggle:hover { color:white; }
+    .dropdown { position:relative; }
+    .dropdown-toggle { border:0; padding:0; background:transparent; color:var(--muted); font:inherit; cursor:pointer; }
+    .dropdown-toggle::after { content:"⌄"; margin-left:7px; }
+    .dropdown-menu { display:none; position:absolute; top:calc(100% + 12px); right:0; min-width:190px; padding:8px; border:1px solid var(--line); border-radius:14px; background:#15152f; box-shadow:0 18px 45px rgba(0,0,0,.3); }
+    .dropdown.open .dropdown-menu { display:grid; gap:3px; }
+    .dropdown-menu a { display:block; padding:9px 11px; border-radius:9px; white-space:nowrap; }
+    .dropdown-menu a:hover { background:rgba(255,255,255,.08); }
+    .menu { display:none; border:1px solid var(--line); color:white; background:var(--panel); border-radius:10px; padding:8px 12px; }
+    .hero { min-height: 660px; display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:30px; padding:90px 0 80px; }
+.hero-art { width:100%; max-width:440px; justify-self:end; overflow:hidden; border-radius:28px; border:1px solid var(--line); box-shadow:0 24px 90px rgba(34,211,238,.10); background:#fff; }
+.hero-art img { display:block; width:100%; height:auto; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; padding:7px 13px; border:1px solid var(--line); border-radius:99px; color:#d8d3f5; background:rgba(255,255,255,.04); font-size:.86rem; }
+    .dot { width:8px; height:8px; border-radius:50%; background:#34d399; box-shadow:0 0 14px #34d399; }
+    h1 { font-size:clamp(3.2rem, 8vw, 6.5rem); line-height:.98; letter-spacing:-.075em; margin:26px 0 22px; max-width:850px; }
+    .gradient { background:linear-gradient(100deg,#fff 5%,#a5f3fc 38%,#c4b5fd 68%,#f0abfc 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { color:var(--muted); font-size:clamp(1.05rem,2vw,1.2rem); max-width:650px; }
+    .actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:32px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:12px; font-weight:700; border:1px solid var(--line); transition:.2s transform,.2s opacity; }
+    .btn:hover { transform:translateY(-3px); }
+    .primary { color:#0b0b1b; border:0; background:linear-gradient(100deg,var(--b),#a78bfa 60%,#f0abfc); }
+    .secondary { background:rgba(255,255,255,.05); }
+    .section { padding:78px 0; }
+    .kicker { color:#a5f3fc; text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:800; }
+    h2 { font-size:clamp(2rem,4vw,3.1rem); line-height:1.1; letter-spacing:-.05em; margin:10px 0 15px; }
+    .section-intro { color:var(--muted); max-width:650px; margin:0 0 30px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
+    .card { padding:24px; border:1px solid var(--line); border-radius:20px; background:var(--panel); box-shadow:0 18px 60px rgba(0,0,0,.12); }
+    .card h3 { margin:12px 0 7px; font-size:1.12rem; }
+    .card p { margin:0; color:var(--muted); font-size:.95rem; }
+    .icon { width:43px; height:43px; display:grid; place-items:center; border-radius:13px; background:linear-gradient(135deg,rgba(34,211,238,.2),rgba(139,92,246,.25)); font-size:1.25rem; }
+    .about-layout { display:grid; grid-template-columns:1.2fr .8fr; gap:22px; align-items:stretch; }
+    .about-note { padding:30px; border-radius:22px; border:1px solid var(--line); background:linear-gradient(140deg,rgba(139,92,246,.16),rgba(34,211,238,.07)); }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
+    .tag { padding:7px 12px; border:1px solid var(--line); border-radius:99px; color:#dedaf6; background:rgba(255,255,255,.04); font-size:.85rem; }
+    .project { min-height:210px; display:flex; flex-direction:column; justify-content:space-between; }
+    .project-label { color:#a5f3fc; font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .project p { margin-bottom:14px; }
+    .profile-photo-card { display:flex; align-items:center; gap:22px; }
+    .profile-photo { width:150px; aspect-ratio:1; object-fit:cover; object-position:center 28%; border-radius:22px; border:2px solid rgba(165,243,252,.55); box-shadow:0 12px 35px rgba(34,211,238,.12); }
+    @media(max-width:520px) { .profile-photo-card { flex-direction:column; align-items:flex-start; } .profile-photo { width:130px; } }
+    .transcript-card { overflow:hidden; }
+    .transcript-image { display:block; width:100%; max-width:760px; height:auto; margin:18px auto 0; border-radius:12px; border:1px solid var(--line); background:white; }
+    .contact-box { padding:clamp(25px,5vw,48px); border-radius:26px; border:1px solid var(--line); background:linear-gradient(120deg,rgba(139,92,246,.22),rgba(34,211,238,.12),rgba(236,72,153,.13)); }
+    .contact-links { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+    footer { padding:28px 0 38px; color:var(--muted); border-top:1px solid var(--line); font-size:.88rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media(max-width:760px) {
+      .navlinks { display:none; position:absolute; top:71px; left:0; right:0; padding:18px 22px; background:#111128; border-bottom:1px solid var(--line); flex-direction:column; gap:14px; }
+      .navlinks.open { display:flex; }
+      .menu { display:block; }
+      .hero { min-height:590px; grid-template-columns:1fr; padding:75px 0; }
+      .hero-art { max-width:330px; justify-self:start; }
+      .grid { grid-template-columns:1fr; }
+      .about-layout { grid-template-columns:1fr; }
+      .section { padding:60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">SAAD<span>.</span></a>
+      <button class="menu" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <div class="dropdown" id="detailsDropdown">
+          <button class="dropdown-toggle" id="detailsToggle" type="button" aria-expanded="false">Menu</button>
+          <div class="dropdown-menu" aria-label="More information">
+            <a href="#personal-details">Personal details</a>
+            <a href="#academic-details">Academic details</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Student · Technology Enthusiast</div>
+        <h1>Hi, I'm <span class="gradient">Saad Ibnea.</span></h1>
+        <p class="lead">A curious student exploring technology, creativity and the web. I enjoy learning how digital things work and turning ideas into useful experiences.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work ↗</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="saad-wordmark.jpg" alt="SAAD wordmark artwork supplied by Saad Ibnea"></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="kicker">A little introduction</div>
+      <h2>Learning today.<br><span class="gradient">Building for tomorrow.</span></h2>
+      <div class="about-layout">
+        <div class="about-note">
+          <p>I'm Saad Ibnea, a student with a strong interest in technology, programming and digital creativity. I'm developing my skills step by step, experimenting with new tools and working towards creating projects that make a difference.</p>
+          <p>My goal is to keep learning, stay curious and turn creative ideas into real digital projects.</p>
+        </div>
+        <div class="card">
+          <div class="icon">✦</div>
+          <h3>What drives me</h3>
+          <p>Curiosity, creativity, problem-solving and the excitement of learning something new.</p>
+          <div class="tags"><span class="tag">Technology</span><span class="tag">Learning</span><span class="tag">Creativity</span><span class="tag">Innovation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="personal-details">
+      <div class="kicker">Get to know me</div>
+      <h2>Personal <span class="gradient">details</span></h2>
+      <div class="card profile-photo-card" style="margin-bottom:20px">
+        <img class="profile-photo" src="saad-ibnea-photo.jpg" alt="Portrait of Saad Ibnea Mohammad">
+        <div><h3>Saad Ibnea Mohammad</h3><p>Student · Technology Enthusiast</p></div>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="icon">♙</div><h3>Full name</h3><p>Saad Ibnea Mohammad</p></article>
+        <article class="card"><div class="icon">⌖</div><h3>Address</h3><p>Dhaka, Bangladesh</p></article>
+        <article class="card"><div class="icon">✦</div><h3>Religion</h3><p>Islam</p></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="academic-details">
+      <div class="kicker">My education</div>
+      <h2>Academic <span class="gradient">details</span></h2>
+      <div class="grid">
+        <article class="card"><div class="icon">📘</div><h3>Class 10 — Test Examination 2026</h3><p>Faizur Rahman Ideal Institute</p><p style="margin-top:10px"><strong>Grand total:</strong> 782 / 850</p><p><strong>Merit position:</strong> 1st in school</p></article>
+        <article class="card"><div class="icon">🏅</div><h3>SSC Result</h3><p><strong>GPA 5.00</strong></p></article>
+        <article class="card"><div class="icon">🎓</div><h3>HSC Result</h3><p>Not published yet.</p></article>
+      </div>
+      <div class="card transcript-card" style="margin-top:20px">
+        <h3>Class 10 Test Examination Transcript — 2026</h3>
+        <p>Academic transcript provided by Saad Ibnea Mohammad.</p>
+        <img class="transcript-image" src="academic-transcript-2026.jpg" alt="Class 10 test examination 2026 academic transcript">
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="kicker">What I'm exploring</div>
+      <h2>Skills & interests</h2>
+      <p class="section-intro">A growing toolkit across technology and creative work. This list can be updated as I learn and build more.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">⌘</div><h3>Web Development</h3><p>Exploring how websites are designed, structured and brought to life.</p></article>
+        <article class="card"><div class="icon">▧</div><h3>Photo Editing</h3><p>Creating and improving visuals with attention to detail and style.</p></article>
+        <article class="card"><div class="icon">▶</div><h3>Video Editing</h3><p>Putting together clips, transitions and stories for digital content.</p></article>
+      </div>
+      <div class="tags"><span class="tag">Canva</span><span class="tag">Adobe Photoshop</span><span class="tag">CapCut</span><span class="tag">Programming</span><span class="tag">Digital Design</span></div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="kicker">Selected work</div>
+      <h2>Projects & experiments</h2>
+      <p class="section-intro">A space for projects, experiments and things I'm proud to make. Replace these starter cards with your real work as you publish it.</p>
+      <div class="grid">
+        <article class="card project"><div><div class="project-label">Project 01 · Web</div><h3>Personal Portfolio</h3><p>This website — a home for my introduction, skills and future projects.</p></div><span class="tag">In progress</span></article>
+        <article class="card project"><div><div class="project-label">Project 02 · Creative</div><h3>Visual Design</h3><p>Creative designs and photo-editing experiments made while learning.</p></div><span class="tag">Add your work</span></article>
+        <article class="card project"><div><div class="project-label">Project 03 · Learning</div><h3>Future Builds</h3><p>New ideas, coding experiments and digital projects coming soon.</p></div><span class="tag">Coming soon</span></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="contact">
+      <div class="contact-box">
+        <div class="kicker">Let's connect</div>
+        <h2>Have an idea? <span class="gradient">Say hello.</span></h2>
+        <p class="section-intro">I'm always open to learning, sharing ideas and connecting with people who enjoy technology and creativity.</p>
+        <div class="contact-links">
+          <!-- Replace the placeholder email and profile URLs below with your real details. -->
+          <a class="btn primary" href="mailto:saadibnea05@gmail.com">Email me ↗</a>
+          <a class="btn secondary" href="https://www.facebook.com/share/1KWptYShvq/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+          <a class="btn secondary" href="https://www.instagram.com/saad.ibnea?jplx=MW04cW8xeW1kYzRqcw==" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> Saad Ibnea. All rights reserved.</span><span>Designed with curiosity ✦</span></div></footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+    const detailsDropdown = document.getElementById("detailsDropdown");
+    const detailsToggle = document.getElementById("detailsToggle");
+    detailsToggle.addEventListener("click", () => {
+      const isOpen = detailsDropdown.classList.toggle("open");
+      detailsToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+    document.addEventListener("click", (event) => {
+      if (!detailsDropdown.contains(event.target)) {
+        detailsDropdown.classList.remove("open");
+        detailsToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      detailsDropdown.classList.remove("open");
+      detailsToggle.setAttribute("aria-expanded", "false");
+    }));
+  </script>
+</body>
+</html>
